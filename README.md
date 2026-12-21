@@ -65,6 +65,7 @@ Seven agent skills for building an AI product as a one-person company, from idea
 | 5 | [**OPC Growth Playbook · 一人公司增长获客**](https://github.com/huaxialucaicaizi/opc-growth-playbook) | 小红书、抖音、视频号冷启动获客 |
 | 6 | [**OPC Pricing & Sales · 定价与成交**](https://github.com/huaxialucaicaizi/opc-pricing-sales) | 定价、套餐、报价单、私域成交 |
 | 7 | [**OPC Registration & Compliance · 一人公司注册与合规**](https://github.com/huaxialucaicaizi/opc-registration-compliance) | 选主体类型、注册清单、年报与合规日历 |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - |
 
 <a id="zh-diff"></a>
 ### 它和单独安装有什么不同
